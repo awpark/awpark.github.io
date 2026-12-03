@@ -9,8 +9,8 @@ window.MEMBERS = [
     name: "Andrew Park",
     role: "Principal investigator",
     pi: true,
-    photo: "andrew-park.jpg",
-    bio: "Andrew is a professor who develops theory to explain and predict the population and evolutionary biology of host\u2013parasite interactions.",
+    photo: "andrew-park-headshot.jpg",
+    bio: "Andrew is a professor who develops theory to explain and predict the population and evolutionary biology of host\u2013parasite interactions. He is also a Senior Editor for the Journal of Animal Ecology.",
     links: [
       { label: "CV", url: "files/park-cv.pdf" }
     ]
